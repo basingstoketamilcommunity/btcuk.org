@@ -47,6 +47,8 @@
           hidden
         />
 
+        <div id="galleryCaption" class="absolute bottom-0 left-0 right-0 z-10 bg-black/60 text-white text-center py-3 px-4 text-lg font-semibold" hidden></div>
+
         <!-- Video -->
         <video
           id="galleryVideo"
@@ -68,12 +70,14 @@
     { type: "image", src: "assets/images/gallery/3.jpg" },
     { type: "video", src: "assets/videos/gallery/3.mp4" },
     { type: "image", src: "assets/images/gallery/5.jpg" },
-    { type: "image", src: "assets/images/gallery/6.jpg" }
+    { type: "image", src: "assets/images/gallery/6.jpg" },
+    { type: "image", src: "assets/images/gallery/20261107_214616.jpg", caption: "BTC Deepavali 2026" }
   ];
 
   let index = 0;
   const img = document.getElementById("galleryImage");
   const video = document.getElementById("galleryVideo");
+  const caption = document.getElementById("galleryCaption");
 
   let imageTimer = null;
 
@@ -108,6 +112,8 @@
 
     if (item.type === "image") {
       img.src = item.src;
+      caption.textContent = item.caption || "";
+      caption.hidden = !item.caption;
       img.hidden = false;
 
       setTimeout(() => img.classList.add("opacity-100"), 50);
@@ -115,6 +121,7 @@
       // Show image for 3 seconds
       imageTimer = setTimeout(fadeOutAndNext, 3000);
     } else {
+      caption.hidden = true;
       video.src = item.src;
       video.currentTime = 0;
       video.hidden = false;
