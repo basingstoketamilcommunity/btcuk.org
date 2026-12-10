@@ -218,7 +218,7 @@
         message.textContent = t.message;
         const name = document.createElement("p");
         name.className = "font-bold mt-3";
-        name.textContent = "— " + (t.isSample ? "Illustrative sample: " : "") + t.name;
+        name.textContent = "— " + t.name;
         slide.append(message, name);
         container.appendChild(slide);
       });
