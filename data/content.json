@@ -66,12 +66,5 @@
       "photo": "assets/images/prasad.png"
     }
   ],
-  "events": [
-    {
-      "title": "Deepavali 2026",
-      "date": "07 November 2026",
-      "poster": "assets/images/BTC Deepavali Celebration 2026.jpeg",
-      "registration": "https://forms.gle/ehHfNznDzjtxyMpV9"
-    }
-  ]
+  "events": []
 }
