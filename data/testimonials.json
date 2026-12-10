@@ -3,5 +3,30 @@
     "name": "Cllr Sashi Mylvaganam",
     "message": "I wanted to congratulate you and your team on the excellent Thai Pongal celebration. It was a fantastic event, and my wife and I thoroughly enjoyed it. Thank you very much for the invitation.",
     "date": "2026-01-24"
+  },
+  {
+    "name": "Priya & James",
+    "message": "We have been attending BTC events for a few years now and it has become something our family really looks forward to. The kids enjoy meeting their friends and we get to catch up with people too. It's nice to have this kind of community in Basingstoke.",
+    "isSample": true
+  },
+  {
+    "name": "Arun Kumar",
+    "message": "First time we attended a BTC celebration we honestly didn't know what to expect. Everyone was so friendly and made us feel comfortable. Since then we have attended a few more events. Really appreciate all the hard work the volunteers put in.",
+    "isSample": true
+  },
+  {
+    "name": "Sarah & Karthik",
+    "message": "My children love the cultural programmes and especially the dancing and music. It is a good opportunity for them to learn about our traditions while having fun. Sometimes they don't want to leave at the end of the event!",
+    "isSample": true
+  },
+  {
+    "name": "Meena Raj",
+    "message": "What I like about BTC is that it brings different families together. You don't have to know everyone already, people are happy to chat and make you feel included. Looking forward to many more celebrations together.",
+    "isSample": true
+  },
+  {
+    "name": "David & Anjali",
+    "message": "A big thank you to everyone involved in organising these events. We know it takes a lot of time and effort, even though most of that work happens behind the scenes. The food, performances and atmosphere are always lovely. Keep up the good work BTC!",
+    "isSample": true
   }
 ]
