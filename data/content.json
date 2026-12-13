@@ -6,14 +6,59 @@
       "photo": "assets/images/bala.jpg"
     },
     {
-      "name": "Prasad",
+      "name": "Thankesh",
+      "role": "Vice Secretary",
+      "photo": "assets/images/thankesh.jpg"
+    },
+    {
+      "name": "Arul",
+      "role": "Treasurer",
+      "photo": "assets/images/Arul.jpg"
+    },
+    {
+      "name": "Nanthan",
+      "role": "Vice Treasurer",
+      "photo": "assets/images/nanthan.png"
+    },
+    {
+      "name": "Shameeque",
       "role": "Trustee",
-      "photo": "assets/images/prasad.png"
+      "photo": "assets/images/BTC.jpg"
+    },
+    {
+      "name": "Murali",
+      "role": "Trustee",
+      "photo": "assets/images/murali.jpg"
     },
     {
       "name": "Eshwar",
       "role": "Secretary",
       "photo": "assets/images/eshwar.jpg"
+    },
+    {
+      "name": "Srirankan",
+      "role": "Trustee",
+      "photo": "assets/images/sri.jpg"
+    },
+    {
+      "name": "Kannan",
+      "role": "Trustee",
+      "photo": "assets/images/BTC.jpg"
+    },
+    {
+      "name": "Hemma",
+      "role": "Trustee",
+      "photo": "assets/images/BTC.jpg"
+    },
+    {
+      "name": "Nalini",
+      "role": "Vice Chairman",
+      "photo": "assets/images/nalini.png"
+    },
+    {
+      "name": "Prasad",
+      "role": "Trustee",
+      "photo": "assets/images/prasad.png"
     },
     {
       "name": "Ramya",
