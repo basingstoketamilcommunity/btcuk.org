@@ -2,68 +2,38 @@
   "trustees": [
     {
       "name": "Bala",
-      "role": "Secretary",
+      "role": "Chairman",
       "photo": "assets/images/bala.jpg"
     },
     {
-      "name": "Thankesh",
-      "role": "Vice Secretary",
-      "photo": "assets/images/thankesh.jpg"
-    },
-    {
-      "name": "Arul",
-      "role": "Treasurer",
-      "photo": "assets/images/Arul.jpg"
-    },
-    {
-      "name": "Nanthan",
-      "role": "Vice Treasurer",
-      "photo": "assets/images/nanthan.png"
-    },
-    {
-      "name": "Shameeque",
+      "name": "Prasad",
       "role": "Trustee",
-      "photo": "assets/images/BTC.jpg"
-    },
-    {
-      "name": "Murali",
-      "role": "Trustee",
-      "photo": "assets/images/murali.jpg"
+      "photo": "assets/images/prasad.png"
     },
     {
       "name": "Eshwar",
-      "role": "Trustee",
+      "role": "Secretary",
       "photo": "assets/images/eshwar.jpg"
     },
     {
-      "name": "Srirankan",
-      "role": "Trustee",
-      "photo": "assets/images/sri.jpg"
-    },
-    {
-      "name": "Swamy",
-      "role": "Trustee",
+      "name": "Ramya",
+      "role": "Committee Member",
       "photo": "assets/images/BTC.jpg"
     },
     {
-      "name": "Kannan",
-      "role": "Trustee",
+      "name": "Hema",
+      "role": "Committee Member",
       "photo": "assets/images/BTC.jpg"
     },
     {
-      "name": "Hemma",
-      "role": "Trustee",
+      "name": "Hemalatha",
+      "role": "Committee Member",
       "photo": "assets/images/BTC.jpg"
     },
     {
-      "name": "Nalini",
-      "role": "Vice Chairman",
-      "photo": "assets/images/nalini.png"
-    },
-    {
-      "name": "Prasad",
-      "role": "Chairman",
-      "photo": "assets/images/prasad.png"
+      "name": "Venba",
+      "role": "Committee Member",
+      "photo": "assets/images/BTC.jpg"
     }
   ],
   "events": []
