@@ -47,7 +47,7 @@
     },
     {
       "name": "Hemma",
-      "role": "Trustee",
+      "role": "Commitee Member",
       "photo": "assets/images/BTC.jpg"
     },
     {
@@ -62,11 +62,6 @@
     },
     {
       "name": "Ramya",
-      "role": "Committee Member",
-      "photo": "assets/images/BTC.jpg"
-    },
-    {
-      "name": "Hema",
       "role": "Committee Member",
       "photo": "assets/images/BTC.jpg"
     },
