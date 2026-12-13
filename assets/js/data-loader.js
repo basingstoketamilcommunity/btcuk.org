@@ -1,6 +1,6 @@
 document.addEventListener('DOMContentLoaded', () => {
 
-  fetch('data/content.json')
+  fetch('data/content.json', { cache: 'no-store' })
     .then(res => res.json())
     .then(data => {
 
