@@ -1,32 +1,113 @@
-# Basingstoke Tamil Community website
+# Basingstoke Tamil Community (BTCUK) – Official Website
 
-Static, mobile-friendly site for the Basingstoke Tamil Community, hosted on GitHub Pages at <https://btcuk.org>.
+This repository contains the source code for the **Basingstoke Tamil Community (BTCUK)** official website.
 
-## Local development
+The website is designed to be:
+- Fully responsive (mobile, tablet, desktop)
+- Free to host (GitHub Pages)
+- Easy to maintain by community volunteers
+- Dynamically driven using Google Drive for media content
 
-```sh
-npm ci
-npm run build
-```
+🌐 **Live Website:** https://btcuk.org
 
-The built site is written to `dist/`. The build generates local, minified Tailwind CSS, creates optimized WebP/JPEG image variants, and stages only public site files. The `production-pages` workflow deploys `dist/` after changes are pushed to `main`.
+---
 
-## Updating content
+## 📌 Features
 
-- Update trustees and event listings in `data/content.json`.
-- Add only approved, consented testimonials to `data/testimonials.json`; these entries are public.
-- Add event photos and videos under `assets/images/` and `assets/videos/`.
-- Registration and membership forms are hosted by Google Forms. Review their data collection and privacy notices before sharing them.
+- Modern, responsive design
+- Community-focused layout
+- Events listing (Pongal, Deepavali, Tamil New Year, etc.)
+- Event registration-ready architecture
+- Trustees & committee members listing
+- Discussion forum (planned)
+- Dynamic loading of:
+  - Event posters
+  - Photos
+  - Videos
+- Free HTTPS (Let’s Encrypt via GitHub Pages)
 
-Do not submit private information through GitHub issues or commit unapproved testimonials. GitHub-hosted issue and repository content is public.
+---
 
-## Security and performance
+## 🏗️ Project Structure
+/
+├── index.html # Homepage
+├── events.html # Events listing
+├── trustees.html # Trustees & committee
+├── forum.html # Community forum (placeholder)
+│
+├── assets/
+│ ├── js/
+│ │ └── data-loader.js # Dynamic content loader
+│ └── images/
+│ └── btc-logo.png # BTCUK logo
+│
+└── data/
+└── content.json # Google Drive-based content mapping
 
-- The site has no server-side application or embedded third-party styling runtime.
-- The production workflow has explicit, minimal Pages permissions and pins its Actions to immutable revisions.
-- Images are optimized during the build; gallery videos load only when a visitor selects them.
-- Public content is rendered as text rather than interpreted as HTML.
 
-## Contact
+---
 
-Basingstoke Tamil Community: <basingstoketamilcommunity@gmail.com>
+## 🗂️ Dynamic Content Management (Google Drive)
+
+All images and videos are hosted in **Google Drive** to keep hosting free and lightweight.
+
+### How it works:
+1. Upload posters, photos, or videos to Google Drive
+2. Make files public (Anyone with link)
+3. Copy the file ID
+4. Update `data/content.json`
+
+### Example:
+json
+{
+  "events": [
+    {
+      "title": "Pongal 2026",
+      "date": "14 January 2026",
+      "poster": "https://drive.google.com/uc?id=FILE_ID"
+    }
+  ]
+}
+
+
+No coding knowledge required for updates.
+
+🚀 Deployment
+
+This site is hosted using GitHub Pages.
+
+Steps:
+
+Push code to the main branch
+Go to Settings → Pages
+Select:
+Source: main
+Folder: /root
+Save
+
+🔐 Security & Performance
+
+HTTPS enabled by default
+No server-side code
+No personal data stored
+Fast loading using lightweight assets
+
+🔮 Future Enhancements
+
+Stripe payment integration for events
+Firebase-based community forum
+Admin dashboard for content updates
+Tamil language toggle
+Membership registration
+
+🤝 Contributions
+
+This is a community project.
+Suggestions, improvements, and contributions are welcome via pull requests.
+
+📧 Contact
+
+Basingstoke Tamil Community (BTCUK)
+📧 Email: basingstoketamilcommunity@gmail.com
+
+🌐 Website: https://btcuk.org
