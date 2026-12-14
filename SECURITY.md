@@ -1,21 +1,7 @@
-# Security Policy
+# Security policy
 
-## Supported Versions
+The `main` branch is the supported version of the website.
 
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
+Please report suspected vulnerabilities privately through GitHub's security advisory reporting feature. Do not include sensitive technical details in a public issue. If private reporting is unavailable, contact the community at basingstoketamilcommunity@gmail.com to arrange a private reporting channel.
 
-| Version | Supported          |
-| ------- | ------------------ |
-| 5.1.x   | :white_check_mark: |
-| 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark: |
-| < 4.0   | :x:                |
-
-## Reporting a Vulnerability
-
-Use this section to tell people how to report a vulnerability.
-
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
-declined, etc.
+We will acknowledge reports as soon as reasonably possible and coordinate any fix before public disclosure.
