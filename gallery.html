@@ -1,142 +1,63 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Gallery – BTC Community</title>
-  <script src="https://cdn.tailwindcss.com"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Community Gallery | Basingstoke Tamil Community</title>
+  <meta name="description" content="Browse photos and videos from Basingstoke Tamil Community celebrations and events." />
+  <link rel="canonical" href="https://btcuk.org/gallery.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Community Gallery | Basingstoke Tamil Community" />
+  <meta property="og:description" content="See moments from Basingstoke Tamil Community celebrations and events." />
+  <meta property="og:url" content="https://btcuk.org/gallery.html" />
+  <meta property="og:image" content="https://btcuk.org/assets/images/BTC%20Deepavali%20Celebration%202026.jpeg" />
+  <link rel="icon" href="assets/images/btc-logo.webp" type="image/webp" />
+  <link rel="stylesheet" href="assets/css/site.css" />
+  <link rel="stylesheet" href="css/style.css" />
 </head>
 
-<body class="bg-gray-100">
-
-  <!-- Header -->
-<header class="bg-white shadow sticky top-0 z-50">
-  <div class="container mx-auto px-4 py-4 flex justify-between items-center">
-    <div class="flex items-center gap-3">
-        <a href="index.html" class="flex items-center gap-3">
-          <img src="assets/images/BTC.jpg" class="w-12" alt="BTC Logo" />
-          <!--<span class="font-extrabold text-lg text-green-800"> BTC </span>-->
-        </a>
+<body class="bg-gray-100 text-gray-900">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="bg-white shadow sticky top-0 z-50">
+    <div class="container mx-auto px-4 py-3 flex flex-col gap-3 sm:flex-row sm:justify-between sm:items-center">
+      <a href="index.html" class="flex items-center gap-3" aria-label="Basingstoke Tamil Community home">
+        <img src="assets/images/btc-logo.webp" class="w-12 h-12 rounded-full object-cover" alt="" width="48" height="48">
+        <span class="font-bold text-red-900">Basingstoke Tamil Community</span>
+      </a>
+      <nav aria-label="Main navigation" class="flex flex-wrap justify-center gap-x-5 gap-y-2 font-semibold">
+        <a href="index.html">Home</a>
+        <a href="events.html">Events</a>
+        <a href="gallery.html" class="text-red-700" aria-current="page">Gallery</a>
+        <a href="trustees.html">Trustees</a>
+      </nav>
     </div>
-    <nav class="space-x-6 font-semibold flex">
-      <a href="index.html" class="text-red-700">Home</a>
-      <a href="events.html">Events</a>
-      <a href="gallery.html">Gallery</a>
-      <a href="trustees.html">Trustees</a>      
-    </nav>
-  </div>
-</header>
-  <section class="py-10 bg-white shadow">
-    <h1 class="text-4xl font-bold text-center text-red-900">
-      Community Gallery
-    </h1>
-    <p class="text-center text-gray-600 mt-2">
-      Photos & Moments from BTC
-    </p>
-  </section>
+  </header>
 
-  <!-- Gallery -->
-  <section class="py-12">
-    <div class="max-w-5xl mx-auto px-4">
+  <main id="main-content" class="mx-auto max-w-6xl px-4 py-12 md:py-16">
+    <h1 class="text-4xl font-bold text-center text-red-900">Community Gallery</h1>
+    <p class="mt-3 text-center text-gray-700">Photos and videos from BTC celebrations and events.</p>
 
-      <div class="relative overflow-hidden rounded-xl shadow-lg bg-black h-[450px] flex items-center justify-center">
-        <!-- Image -->
-        <img
-          id="galleryImage"
-          class="absolute w-full h-full object-contain transition-opacity duration-1000 opacity-100"
-          hidden
-        />
-
-        <div id="galleryCaption" class="absolute bottom-0 left-0 right-0 z-10 bg-black/60 text-white text-center py-3 px-4 text-lg font-semibold" hidden></div>
-
-        <!-- Video -->
-        <video
-          id="galleryVideo"
-          class="absolute w-full h-full object-contain transition-opacity duration-1000 opacity-0"
-          muted
-          playsinline
-        ></video>
+    <section aria-label="Community event photos and videos" class="mt-8">
+      <div class="gallery-frame relative flex w-full items-center justify-center overflow-hidden rounded-xl bg-black shadow-lg">
+        <img id="galleryImage" class="h-full w-full object-contain" alt="" hidden>
+        <video id="galleryVideo" class="h-full w-full object-contain" controls playsinline preload="none" hidden></video>
+        <p id="galleryEmpty" class="px-6 text-center text-white" role="status" hidden></p>
       </div>
+      <div class="mt-4 flex items-center justify-center gap-4">
+        <button id="galleryPrevious" type="button" class="rounded-full bg-red-900 px-5 py-3 font-semibold text-white hover:bg-red-800" aria-label="Show previous gallery item">Previous</button>
+        <p id="galleryStatus" class="min-w-24 text-center text-sm text-gray-700" aria-live="polite"></p>
+        <button id="galleryNext" type="button" class="rounded-full bg-red-900 px-5 py-3 font-semibold text-white hover:bg-red-800" aria-label="Show next gallery item">Next</button>
+      </div>
+      <p class="mt-3 text-center text-sm text-gray-600">Choose a video and use its controls to play it.</p>
+    </section>
+  </main>
 
-    </div>
-  </section>
+  <footer class="bg-red-900 py-8 text-center text-amber-100">
+    <p><a href="mailto:basingstoketamilcommunity@gmail.com" class="underline">Email the community</a></p>
+    <p class="mt-2 text-sm">© <span data-current-year>2026</span> Basingstoke Tamil Community (BTC)</p>
+  </footer>
 
-  <script>
-  const media = [
-    { type: "image", src: "assets/images/gallery/1.jpg" },
-    { type: "video", src: "assets/videos/gallery/1.mp4" },
-    { type: "image", src: "assets/images/gallery/2.jpg" },
-    { type: "video", src: "assets/videos/gallery/2.mp4" },
-    { type: "image", src: "assets/images/gallery/3.jpg" },
-    { type: "video", src: "assets/videos/gallery/3.mp4" },
-    { type: "image", src: "assets/images/gallery/5.jpg" },
-    { type: "image", src: "assets/images/gallery/6.jpg" },
-    { type: "image", src: "assets/images/gallery/20261107_214616.jpg", caption: "BTC Deepavali 2026" }
-  ];
-
-  let index = 0;
-  const img = document.getElementById("galleryImage");
-  const video = document.getElementById("galleryVideo");
-  const caption = document.getElementById("galleryCaption");
-
-  let imageTimer = null;
-
-  function clearTimers() {
-    if (imageTimer) {
-      clearTimeout(imageTimer);
-      imageTimer = null;
-    }
-    video.onended = null;
-  }
-
-  function fadeOutAndNext() {
-    img.classList.remove("opacity-100");
-    video.classList.remove("opacity-100");
-
-    setTimeout(() => {
-      index = (index + 1) % media.length;
-      showCurrentMedia();
-    }, 1000); // fade duration
-  }
-
-  function showCurrentMedia() {
-    clearTimers();
-
-    const item = media[index];
-
-    img.hidden = true;
-    video.hidden = true;
-
-    img.classList.remove("opacity-100");
-    video.classList.remove("opacity-100");
-
-    if (item.type === "image") {
-      img.src = item.src;
-      caption.textContent = item.caption || "";
-      caption.hidden = !item.caption;
-      img.hidden = false;
-
-      setTimeout(() => img.classList.add("opacity-100"), 50);
-
-      // Show image for 3 seconds
-      imageTimer = setTimeout(fadeOutAndNext, 3000);
-    } else {
-      caption.hidden = true;
-      video.src = item.src;
-      video.currentTime = 0;
-      video.hidden = false;
-      video.play();
-
-      setTimeout(() => video.classList.add("opacity-100"), 50);
-
-      // Move to next only when video fully ends
-      video.onended = fadeOutAndNext;
-    }
-  }
-
-  // Start gallery
-  showCurrentMedia();
-</script>
-
+  <script src="assets/js/gallery.js" defer></script>
+  <script src="assets/js/site.js" defer></script>
 </body>
 </html>
